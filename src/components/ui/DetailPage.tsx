@@ -12,6 +12,7 @@ import FaqSection from "@/components/ui/FaqSection";
 import CTASection from "@/components/ui/CTASection";
 import Button from "@/components/ui/Button";
 import JsonLd from "@/components/ui/JsonLd";
+import SidebarBookingForm from "@/components/ui/SidebarBookingForm";
 import { siteConfig } from "@/lib/site-config";
 import { webPageSchema } from "@/lib/schema";
 import type { ContentSection, Fact, Faq } from "@/lib/content/types";
@@ -34,6 +35,8 @@ type DetailPageProps = {
   schema?: Record<string, unknown>;
   ctaTitle: string;
   ctaDescription: string;
+  // When set, the sidebar shows a booking form for this city instead of the buttons.
+  bookingCity?: string;
 };
 
 export default function DetailPage({
@@ -54,6 +57,7 @@ export default function DetailPage({
   schema,
   ctaTitle,
   ctaDescription,
+  bookingCity,
 }: DetailPageProps) {
   const layout = photos ? planPhotoLayout(photos.gallery, sections.length) : undefined;
 
@@ -79,7 +83,19 @@ export default function DetailPage({
             ) : null}
           </article>
 
-          <aside className="flex flex-col gap-6 lg:sticky lg:top-28 lg:self-start">
+          <aside
+            className={
+              bookingCity
+                ? "flex flex-col gap-6"
+                : "flex flex-col gap-6 lg:sticky lg:top-28 lg:self-start"
+            }
+          >
+            {bookingCity ? (
+              <div className="order-last lg:sticky lg:top-28">
+                <SidebarBookingForm city={bookingCity} />
+              </div>
+            ) : null}
+
             {facts && facts.length > 0 ? (
               <div className="border border-brand-gray p-7">
                 <h3 className="text-lg font-semibold text-brand-dark">{factsTitle}</h3>
@@ -96,6 +112,7 @@ export default function DetailPage({
               </div>
             ) : null}
 
+            {bookingCity ? null : (
             <div className="bg-brand-dark p-7">
               <h3 className="text-lg font-semibold text-white">Book This Ride</h3>
               <p className="mt-2 text-sm leading-relaxed text-white/70">
@@ -120,6 +137,7 @@ export default function DetailPage({
                 </Button>
               </div>
             </div>
+            )}
           </aside>
         </div>
       </section>

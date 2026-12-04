@@ -77,6 +77,7 @@ export default async function LocationDetailPage({ params }: PageParams) {
       })}
       ctaTitle={`Book a Taxi in ${page.name}`}
       ctaDescription={ctaLines[`locations/${slug}`]}
+      bookingCity={page.name}
     />
   );
 }
