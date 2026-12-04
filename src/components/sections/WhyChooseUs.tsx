@@ -7,7 +7,7 @@ const benefitIcons: Record<string, BenefitName> = {
   "Planned Around Your Schedule": "schedule",
   "Clear Pricing": "pricing",
   "Comfortable Vehicles": "vehicle",
-  "Makkah, Madinah, Jeddah & Taif": "region",
+  "Saudi Arabia & GCC": "region",
   "Always Available": "available",
 };
 

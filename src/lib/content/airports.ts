@@ -2,6 +2,7 @@ import { airportExtras } from "@/lib/content/extra-places";
 import { airportTopups } from "@/lib/content/extra-topups";
 import { finalExtras } from "@/lib/content/extra-final";
 import type { ContentSection, Fact, Faq } from "@/lib/content/types";
+import { kingdomAirportPages } from "@/lib/content/airports-kingdom";
 
 export type AirportPage = {
   slug: string;
@@ -379,7 +380,7 @@ const baseAirportPages: AirportPage[] = [
   },
 ];
 
-export const airportPages: AirportPage[] = baseAirportPages.map((page) => ({
+export const airportPages: AirportPage[] = [...baseAirportPages, ...kingdomAirportPages].map((page) => ({
   ...page,
   sections: [
     ...page.sections,

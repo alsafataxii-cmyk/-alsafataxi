@@ -136,6 +136,7 @@ export const serviceIllustrations: Record<string, ComponentType<IllustrationProp
   "ziyarat-tours": ZiyaratIcon,
   "city-taxi": PrivateTaxiIcon,
   "intercity-transfers": IntercityTaxiIcon,
+  "gcc-cross-border-transfers": IntercityTaxiIcon,
   "private-chauffeur": ChauffeurIcon,
   "hotel-transfers": HotelTransferIcon,
   "business-transportation": BusinessIcon,

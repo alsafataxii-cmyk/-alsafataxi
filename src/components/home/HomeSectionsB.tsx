@@ -38,7 +38,7 @@ const cities = [
 export function CityCoverage() {
   return (
     <Band>
-      <SectionHeading eyebrow="Where we drive" title="Taxi Services Across Makkah, Madinah, Jeddah & Taif" />
+      <SectionHeading eyebrow="Where we drive" title="Taxi Services in the Holy Cities, Jeddah & Taif" />
       <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {cities.map((city) => {
           const Illustration = locationIllustrations[city.slug];
@@ -171,7 +171,7 @@ const expect = [
   { title: "Pickup planned from your details", copy: "Flight, hotel and passenger information is used to plan the trip." },
   { title: "Suitable vehicles", copy: "Cars, SUVs and vans for individuals, families and groups." },
   { title: "Direct communication", copy: "Call or message us on WhatsApp, with no booking platform in between." },
-  { title: "Regional coverage and 24/7 booking", copy: "Makkah, Madinah, Jeddah and Taif, with the booking line open around the clock." },
+  { title: "Regional coverage and 24/7 booking", copy: "Cities across Saudi Arabia and cross-border trips to the GCC, with the booking line open around the clock." },
 ];
 
 export function WhatToExpect() {

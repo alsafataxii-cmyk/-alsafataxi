@@ -37,7 +37,7 @@ export default function RoutesHubPage() {
     <div className="has-mobile-bar">
       <JsonLd
         data={webPageSchema({
-          name: "Taxi Routes Between Makkah, Madinah, Jeddah & Taif",
+          name: "Taxi Routes Across Saudi Arabia & GCC",
           description,
           path,
         })}

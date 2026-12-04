@@ -16,6 +16,7 @@ import {
   Landmark,
   PlaneTakeoff,
   Route,
+  Globe,
 } from "lucide-react";
 
 export type Service = {
@@ -31,9 +32,9 @@ export const services: Service[] = [
     slug: "airport-transfers",
     title: "Airport Transfers",
     description:
-      "Private pickups and drop-offs at Jeddah, Madinah and Taif airports, with onward travel to Makkah.",
+      "Private pickups and drop-offs at Jeddah, Riyadh, Dammam, Madinah and other Saudi airports, with onward travel anywhere in the Kingdom.",
     longDescription:
-      "Book a private pickup or drop-off at King Abdulaziz International (Jeddah), Prince Mohammad bin Abdulaziz International (Madinah) or Taif International Airport, with onward travel to hotels in Makkah, Madinah, Jeddah and Taif. Share your flight number when you book so the pickup is planned around your arrival.",
+      "Book a private pickup or drop-off at King Abdulaziz International (Jeddah), Prince Mohammad bin Abdulaziz International (Madinah) Taif, King Khalid (Riyadh), King Fahd (Dammam) and other airports across Saudi Arabia, with onward travel to hotels anywhere in the Kingdom. Share your flight number when you book so the pickup is planned around your arrival.",
     icon: Plane,
   },
   {
@@ -50,15 +51,15 @@ export const services: Service[] = [
     title: "City Taxi",
     description: "Pre-booked private taxis for everyday journeys within the city.",
     longDescription:
-      "For everyday journeys around town, Al Safa Taxi offers pre-booked private rides with a driver who arrives at an agreed time, in Makkah, Madinah, Jeddah and Taif.",
+      "For everyday journeys around town, Al Safa Taxi offers pre-booked private rides with a driver who arrives at an agreed time, in cities across Saudi Arabia, from Riyadh and Dammam to Makkah, Madinah and Jeddah.",
     icon: Car,
   },
   {
     slug: "intercity-transfers",
     title: "Intercity Transfers",
-    description: "Comfortable, direct travel between Makkah, Madinah, Jeddah and Taif.",
+    description: "Comfortable, direct travel between cities across Saudi Arabia.",
     longDescription:
-      "Travel between Makkah, Madinah, Jeddah and Taif in a private vehicle, door to door, with your group and luggage together and stops planned for prayer and rest.",
+      "Travel between Saudi cities, from Makkah and Madinah to Riyadh, Dammam, AlUla and Abha, in a private vehicle, door to door, with your group and luggage together and stops planned for prayer and rest.",
     icon: MapPinned,
   },
   {
@@ -73,7 +74,7 @@ export const services: Service[] = [
     slug: "hotel-transfers",
     title: "Hotel Transfers",
     description:
-      "Airport pickups, hotel-to-hotel moves and departures across Makkah, Madinah, Jeddah and Taif.",
+      "Airport pickups, hotel-to-hotel moves and departures in cities across Saudi Arabia.",
     longDescription:
       "Private transfers to and from your hotel, planned around your check-in and checkout times, including hotels near the Haram and the Prophet's Mosque where vehicle access can vary.",
     icon: Building2,
@@ -85,6 +86,14 @@ export const services: Service[] = [
     longDescription:
       "From single executive transfers to transportation for delegations and corporate events, planned around your guest numbers, arrival times and venues.",
     icon: Briefcase,
+  },
+  {
+    slug: "gcc-cross-border-transfers",
+    title: "GCC Cross-Border Transfers",
+    description: "Private cars from Saudi Arabia to the UAE, Qatar, Bahrain, Kuwait and Oman.",
+    longDescription:
+      "Door-to-door journeys from Riyadh, Dammam and other Saudi cities across the border to Dubai, Abu Dhabi, Doha, Bahrain, Kuwait and Muscat, planned around border crossings and your documents.",
+    icon: Globe,
   },
 ];
 
@@ -182,6 +191,16 @@ export const locations: LocationEntry[] = [
     href: "/locations/jeddah",
   },
   { slug: "taif", name: "Taif", subtitle: "Highland City", type: "city", href: "/locations/taif" },
+  { slug: "riyadh", name: "Riyadh", subtitle: "Capital City", type: "city", href: "/locations/riyadh" },
+  { slug: "dammam", name: "Dammam", subtitle: "Eastern Province", type: "city", href: "/locations/dammam" },
+  { slug: "al-khobar", name: "Al Khobar", subtitle: "Gulf Coast", type: "city", href: "/locations/al-khobar" },
+  { slug: "yanbu", name: "Yanbu", subtitle: "Red Sea Port", type: "city", href: "/locations/yanbu" },
+  { slug: "alula", name: "AlUla", subtitle: "Heritage Oasis", type: "city", href: "/locations/alula" },
+  { slug: "tabuk", name: "Tabuk", subtitle: "Northwest Gateway", type: "city", href: "/locations/tabuk" },
+  { slug: "abha", name: "Abha", subtitle: "Asir Highlands", type: "city", href: "/locations/abha" },
+  { slug: "qassim", name: "Qassim", subtitle: "Central Region", type: "city", href: "/locations/qassim" },
+  { slug: "hail", name: "Hail", subtitle: "Northern Region", type: "city", href: "/locations/hail" },
+  { slug: "jazan", name: "Jazan", subtitle: "Southern Coast", type: "city", href: "/locations/jazan" },
   {
     slug: "jeddah-airport",
     name: "King Abdulaziz International",
@@ -202,6 +221,41 @@ export const locations: LocationEntry[] = [
     subtitle: "Taif · TIF",
     type: "airport",
     href: "/airports/taif-airport",
+  },
+  {
+    slug: "riyadh-airport",
+    name: "King Khalid International",
+    subtitle: "Riyadh · RUH",
+    type: "airport",
+    href: "/airports/riyadh-airport",
+  },
+  {
+    slug: "dammam-airport",
+    name: "King Fahd International",
+    subtitle: "Dammam · DMM",
+    type: "airport",
+    href: "/airports/dammam-airport",
+  },
+  {
+    slug: "alula-airport",
+    name: "AlUla International",
+    subtitle: "AlUla · ULH",
+    type: "airport",
+    href: "/airports/alula-airport",
+  },
+  {
+    slug: "abha-airport",
+    name: "Abha International",
+    subtitle: "Abha · AHB",
+    type: "airport",
+    href: "/airports/abha-airport",
+  },
+  {
+    slug: "tabuk-airport",
+    name: "Prince Sultan bin Abdulaziz",
+    subtitle: "Tabuk · TUU",
+    type: "airport",
+    href: "/airports/tabuk-airport",
   },
 ];
 
@@ -250,9 +304,9 @@ export const whyAlSafa: WhyItem[] = [
     icon: Car,
   },
   {
-    title: "Makkah, Madinah, Jeddah & Taif",
+    title: "Saudi Arabia & GCC",
     description:
-      "We focus on the Western Region, from airport transfers to Ziyarat and journeys between the Holy Cities.",
+      "From Umrah transfers in Makkah and Madinah to Riyadh, Dammam and cross-border trips to the Gulf.",
     icon: Landmark,
   },
   {

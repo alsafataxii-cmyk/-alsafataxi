@@ -1,8 +1,12 @@
 import type { Faq } from "@/lib/content/types";
+import { kingdomRouteNotes } from "@/lib/content/routes-kingdom";
+import { gccRouteNotes } from "@/lib/content/routes-gcc";
 
 // Per-route planning notes for the /routes hub. Distances and times come from the
 // route pages themselves; only the practical notes live here.
 export const routeNotes: Record<string, { goodFor: string; planFor: string }> = {
+  ...kingdomRouteNotes,
+  ...gccRouteNotes,
   "jeddah-airport-to-makkah": {
     goodFor: "Umrah arrivals heading straight to a Makkah hotel.",
     planFor: "Immigration and baggage time after landing, and the drop-off point near the Haram.",
@@ -73,6 +77,8 @@ export const originOrder = [
   "Taif",
   "Madinah Airport",
   "Taif Airport",
+  "Riyadh",
+  "Dammam",
 ];
 
 export const featured: { slug: string; title: string; why: string }[] = [

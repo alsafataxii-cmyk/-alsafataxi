@@ -59,7 +59,7 @@ export default async function AirportDetailPage({ params }: PageParams) {
         locations: [page.locationSlug],
         airports: otherAirports,
         routes: page.routeSlugs,
-        includeUmrah: page.locationSlug !== "taif",
+        includeUmrah: ["makkah", "madinah", "jeddah"].includes(page.locationSlug),
       })}
       faqs={page.faqs}
       faqTitle={`${page.city} Airport Transfer FAQs`}

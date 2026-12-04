@@ -10,8 +10,8 @@ export default function Services() {
         <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
           <SectionHeading
             eyebrow="What We Offer"
-            title="Taxi & Private Transportation Services in Makkah, Madinah, Jeddah & Taif"
-            description="From a single airport pickup to coordinated corporate travel, our services are tailored to how you move around the four cities."
+            title="Taxi & Private Transportation Services in Saudi Arabia & GCC"
+            description="From a single airport pickup to coordinated corporate travel, our services are tailored to how you move around Saudi Arabia and the Gulf."
           />
           <Button href="/services" variant="outline-dark" className="shrink-0">
             View All Services

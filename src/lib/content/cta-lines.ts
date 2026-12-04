@@ -1,5 +1,16 @@
 // One closing line per detail page, written for that page's journey.
+import { kingdomLocationCtaLines } from "@/lib/content/locations-kingdom";
+import { kingdomAirportCtaLines } from "@/lib/content/airports-kingdom";
+import { kingdomRouteCtaLines } from "@/lib/content/routes-kingdom";
+import { gccRouteCtaLines } from "@/lib/content/routes-gcc";
+import { gccServiceCtaLine } from "@/lib/content/services-gcc";
+
 export const ctaLines: Record<string, string> = {
+  ...kingdomLocationCtaLines,
+  ...kingdomAirportCtaLines,
+  ...kingdomRouteCtaLines,
+  ...gccRouteCtaLines,
+  "services/gcc-cross-border-transfers": gccServiceCtaLine,
   // Routes
   "routes/jeddah-airport-to-makkah":
     "Landing in Jeddah for Umrah? Send your flight number, group size and Makkah hotel and we will confirm the car and price.",

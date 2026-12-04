@@ -103,11 +103,11 @@ export function DirectAnswer() {
     <Band>
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.3fr_1fr]">
         <div className="flex flex-col gap-5">
-          <SectionHeading eyebrow="At a glance" title="Popular Taxi Routes in Western Saudi Arabia" />
+          <SectionHeading eyebrow="At a glance" title="Popular Taxi Routes in Saudi Arabia & GCC" />
           <p data-reveal className="text-lg leading-relaxed text-brand-dark/80">
-            Al Safa Taxi arranges private journeys between Makkah, Madinah, Jeddah and Taif, and
-            transfers from Jeddah, Madinah and Taif airports. Common routes include Jeddah Airport to
-            Makkah, Makkah to Madinah, Jeddah to Madinah, Makkah to Taif and Madinah to Jeddah.
+            Al Safa Taxi arranges private journeys between cities across Saudi Arabia and cross-border
+            trips to the GCC. Common routes include Jeddah Airport to Makkah, Makkah to Madinah,
+            Riyadh to Dammam, Madinah to AlUla, Dammam to Bahrain and Riyadh to Dubai.
           </p>
           <p data-reveal className="text-base leading-relaxed text-brand-dark/70">
             Journey times shown here are approximate, because traffic, pickup locations, road
@@ -324,7 +324,7 @@ export function Itineraries() {
 export function DistanceTable() {
   return (
     <Band tone="sand">
-      <SectionHeading eyebrow="Distances" title="How Far Are Makkah, Madinah, Jeddah & Taif?" />
+      <SectionHeading eyebrow="Distances" title="Distances and Journey Times" />
 
       <div data-reveal className="mt-8 hidden border border-brand-gray bg-white md:block">
         <table className="w-full border-collapse text-left text-sm">

@@ -15,9 +15,9 @@ import JsonLd from "@/components/ui/JsonLd";
 import { collectionSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Taxi Services in Makkah, Madinah, Jeddah & Taif",
+  title: "Taxi Services in Saudi Arabia & GCC",
   description:
-    "Airport transfers, Ziyarat tours, city taxi, intercity, chauffeur, hotel and business transportation in Makkah, Madinah, Jeddah and Taif. Book 24/7.",
+    "Airport transfers, Ziyarat tours, city taxi, intercity, chauffeur, hotel and business transportation across Saudi Arabia, plus GCC cross-border trips. Book 24/7.",
   path: "/services",
 });
 
@@ -27,14 +27,14 @@ export default function ServicesPage() {
       <JsonLd
         data={collectionSchema({
           name: "Taxi & Transfer Services",
-          description: "Private taxi and transfer services across Makkah, Madinah, Jeddah and Taif.",
+          description: "Private taxi and transfer services across Saudi Arabia and into the GCC.",
           path: "/services",
           items: serviceCards.map(({ service, href }) => ({ name: service.title, href })),
         })}
       />
       <PageHero
         eyebrow="What We Offer"
-        title="Taxi & Private Transportation Services in Makkah, Madinah, Jeddah & Taif"
+        title="Taxi & Private Transportation Services in Saudi Arabia & GCC"
         description="Whether you need a single airport pickup or ongoing transportation for your business, Al Safa Taxi has a service built for it."
       />
       <Breadcrumbs items={[{ label: "Services", href: "/services" }]} />

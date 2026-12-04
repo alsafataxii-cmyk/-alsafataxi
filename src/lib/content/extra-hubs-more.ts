@@ -131,7 +131,7 @@ export const hubMore: Record<string, ContentSection[]> = {
     {
       heading: "Where our base is and where we drive",
       paragraphs: [
-        "The address and hours on this page are our business details, and our drivers work across Makkah, Madinah, Jeddah and Taif, not from a single counter. You do not need to visit us to book, and there is no office to find on arrival. Your driver comes to you, at the airport, the hotel or the address you give, and the best way to reach us before that is by phone or WhatsApp.",
+        "The address and hours on this page are our business details, and our drivers work across Saudi Arabia, not from a single counter. You do not need to visit us to book, and there is no office to find on arrival. Your driver comes to you, at the airport, the hotel or the address you give, and the best way to reach us before that is by phone or WhatsApp.",
         "If you are writing about a past journey, such as a lost item or a question about a ride, include the date, the route and the vehicle if you remember it, and we will look into it.",
       ],
     },

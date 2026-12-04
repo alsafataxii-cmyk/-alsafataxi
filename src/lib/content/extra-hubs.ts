@@ -57,7 +57,7 @@ export const hubExtras: Record<string, ContentSection[]> = {
 
   locations: [
     {
-      heading: "How the four cities relate to each other",
+      heading: "How Makkah, Madinah, Jeddah and Taif relate to each other",
       paragraphs: [
         "Makkah and Madinah are the holy cities. Jeddah is the commercial hub, with the largest airport, and Taif is a mountain town above Makkah. Together they form a rough Y: Jeddah and Makkah are about an hour apart, Makkah and Taif a little further, and Madinah is the long arm of the Y, four to five hours north of both. Seeing it this way helps with planning. A trip that looks like four destinations is really a coastal pair, a mountain detour and a long highway.",
         "The city pages explain each place on its own terms, while the [route pages](/routes) deal with the roads between them.",

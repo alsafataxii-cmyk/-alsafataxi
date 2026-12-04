@@ -7,7 +7,7 @@ export const servicesFaqs: Faq[] = [
   {
     question: "Which services do you offer?",
     answer:
-      "Airport transfers, Ziyarat tours, city taxi, intercity transfers, private chauffeur, hotel transfers and business transportation in Makkah, Madinah, Jeddah and Taif.",
+      "Airport transfers, Ziyarat tours, city taxi, intercity transfers, private chauffeur, hotel transfers and business transportation across Saudi Arabia, plus cross-border transfers to the GCC.",
   },
   {
     question: "Can I combine several services in one booking?",
@@ -89,17 +89,17 @@ export const locationsFaqs: Faq[] = [
   {
     question: "Which cities do you cover?",
     answer:
-      "Our service area is Makkah, Madinah, Jeddah and Taif, including transfers at Jeddah, Madinah and Taif airports.",
+      "Cities across Saudi Arabia: Makkah, Madinah, Jeddah, Taif, Riyadh, Dammam, Al Khobar, Yanbu, AlUla, Tabuk, Abha, Qassim, Hail and Jazan, with transfers at their airports.",
   },
   {
-    question: "Do you cover other cities such as Riyadh or Dammam?",
+    question: "Do you go to other GCC countries?",
     answer:
-      "No. Our service area is Makkah, Madinah, Jeddah and Taif, and the journeys between them.",
+      "Yes, as cross-border trips from Saudi Arabia to the UAE, Qatar, Bahrain, Kuwait and Oman. See [GCC cross-border transfers](/services/gcc-cross-border-transfers).",
   },
   {
     question: "Do you travel between the cities?",
     answer:
-      "Yes. We run private intercity journeys between Makkah, Madinah, Jeddah and Taif. See our popular routes for distances and journey times.",
+      "Yes. We run private intercity journeys across Saudi Arabia, from Makkah to Madinah to Riyadh to Dammam. See our routes for distances and journey times.",
   },
   {
     question: "Can I book Ziyarat in Makkah and Madinah?",

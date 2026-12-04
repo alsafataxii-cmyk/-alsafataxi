@@ -9,7 +9,7 @@ export const siteConfig = {
   owner: "Ahsan Khan",
   tagline: "Safe Journeys, Greater Destinations",
   description:
-    "Al Safa Taxi provides private transportation and Ziyarat tours across Makkah, Madinah, Jeddah and Taif — airport transfers, city taxi, intercity travel and professional chauffeur service, available 24/7.",
+    "Al Safa Taxi provides private transportation and Ziyarat tours across Saudi Arabia — Makkah, Madinah, Jeddah, Riyadh, Dammam and more — plus cross-border trips to the GCC: airport transfers, city taxi, intercity travel and chauffeur service, available 24/7.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://alsafataxi.com",
   phone: "+966 50 048 8604",
   phoneHref: "tel:+966500488604",
@@ -20,7 +20,7 @@ export const siteConfig = {
   trustpilotUrl: "https://www.trustpilot.com/review/alsafataxi.com",
   hours: "Available 24 hours a day, 7 days a week",
   // Bump when site content changes meaningfully; used as the sitemap lastModified date.
-  contentUpdated: "2026-10-03",
+  contentUpdated: "2026-12-04",
 } as const;
 
 export const mainNav: NavLink[] = [
@@ -45,6 +45,7 @@ export const footerServiceLinks: NavLink[] = [
   { label: "Private Chauffeur", href: "/services/private-chauffeur" },
   { label: "Hotel Transfers", href: "/services/hotel-transfers" },
   { label: "Business Transportation", href: "/services/business-transportation" },
+  { label: "GCC Cross-Border Transfers", href: "/services/gcc-cross-border-transfers" },
 ];
 
 // Leave href empty until the real profile URL exists; empty entries are not rendered.

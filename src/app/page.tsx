@@ -4,12 +4,12 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   ...pageMetadata({
-    title: "Taxi Service in Makkah, Madinah, Jeddah & Taif",
+    title: "Taxi Service in Saudi Arabia & GCC",
     description:
-      "Private taxi, airport transfers, Umrah transportation and Ziyarat tours in Makkah, Madinah, Jeddah and Taif. Book 24/7 with Al Safa Taxi.",
+      "Private taxi across Saudi Arabia: airport transfers, Umrah transport, intercity rides from Riyadh, Jeddah and Dammam, and cross-border trips to the GCC. Book 24/7.",
     path: "/",
   }),
-  title: { absolute: "Taxi Service in Makkah, Madinah, Jeddah & Taif | Al Safa Taxi" },
+  title: { absolute: "Taxi Service in Saudi Arabia & GCC | Al Safa Taxi" },
 };
 
 export default function Home() {

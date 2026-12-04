@@ -2,6 +2,7 @@ import { serviceExtras } from "@/lib/content/extra-services";
 import { serviceTopups } from "@/lib/content/extra-topups";
 import { finalExtras } from "@/lib/content/extra-final";
 import type { ContentSection, Fact, Faq } from "@/lib/content/types";
+import { gccServicePage } from "@/lib/content/services-gcc";
 
 export type ServicePage = {
   slug: string;
@@ -18,22 +19,22 @@ export type ServicePage = {
   faqs: Faq[];
 };
 
-const allLocations = ["makkah", "madinah", "jeddah", "taif"];
+const allLocations = ["makkah", "madinah", "jeddah", "taif", "riyadh", "dammam"];
 
 const baseServicePages: ServicePage[] = [
   {
     slug: "airport-transfers",
-    metaTitle: "Airport Transfers in Jeddah, Madinah & Taif",
+    metaTitle: "Airport Transfers in Saudi Arabia: JED, RUH, DMM, MED",
     metaDescription:
-      "Book a private airport transfer at Jeddah, Madinah or Taif airport. See which airport serves your city, what to send us and how pickups and drop-offs work.",
-    h1: "Private Airport Transfers in Jeddah, Madinah & Taif",
+      "Book a private airport transfer at Jeddah, Riyadh, Dammam, Madinah, Taif and other Saudi airports. See which airport serves your city, what to send us and how pickups and drop-offs work.",
+    h1: "Private Airport Transfers Across Saudi Arabia",
     heroDescription:
-      "Pickups and drop-offs at King Abdulaziz, Prince Mohammad bin Abdulaziz and Taif airports, with onward travel to Makkah and Madinah.",
+      "Pickups and drop-offs at King Abdulaziz, King Khalid, King Fahd, Prince Mohammad bin Abdulaziz, Taif and other Saudi airports, with onward travel anywhere in the Kingdom.",
     intro:
       "An airport transfer here is rarely just a ride to a nearby hotel. The airport you land at may be 100 or 450 km from where you are staying, the arrival is often after a long flight, and Makkah has no airport of its own. This page explains which airport serves which city, how pickups and drop-offs are arranged, and what to tell us so the car is there when you come out.",
     facts: [
-      { label: "Airports", value: "Jeddah (JED), Madinah (MED), Taif (TIF)" },
-      { label: "Destinations", value: "Makkah, Madinah, Jeddah and Taif" },
+      { label: "Airports", value: "JED, MED, TIF, RUH, DMM, ULH, AHB, TUU" },
+      { label: "Destinations", value: "Any city we serve in Saudi Arabia" },
     ],
     sections: [
       {
@@ -58,6 +59,18 @@ const baseServicePages: ServicePage[] = [
             heading: "Taif (TIF)",
             paragraphs: [
               "For visitors going up to Taif or down to Makkah. See [Taif Airport taxi](/airports/taif-airport).",
+            ],
+          },
+          {
+            heading: "Riyadh (RUH) and Dammam (DMM)",
+            paragraphs: [
+              "For the capital and the Eastern Province, and the usual starting points for cross-border trips to the GCC. See [Riyadh Airport taxi](/airports/riyadh-airport) and [Dammam Airport taxi](/airports/dammam-airport).",
+            ],
+          },
+          {
+            heading: "AlUla, Abha and Tabuk",
+            paragraphs: [
+              "Smaller airports for the heritage sites of the north-west and the Asir mountains. See [AlUla Airport](/airports/alula-airport), [Abha Airport](/airports/abha-airport) and [Tabuk Airport](/airports/tabuk-airport).",
             ],
           },
         ],
@@ -247,16 +260,16 @@ const baseServicePages: ServicePage[] = [
   },
   {
     slug: "city-taxi",
-    metaTitle: "City Taxi in Makkah, Madinah, Jeddah & Taif",
+    metaTitle: "City Taxi in Saudi Arabia: Makkah, Riyadh, Jeddah & More",
     metaDescription:
       "Pre-book a private city taxi in Makkah, Madinah, Jeddah or Taif for hotels, shopping and appointments, and avoid hunting for a ride at prayer times.",
-    h1: "City Taxi Service in Makkah, Madinah, Jeddah & Taif",
+    h1: "City Taxi Service Across Saudi Arabia",
     heroDescription:
-      "Pre-booked private taxis for everyday journeys within Makkah, Madinah, Jeddah and Taif.",
+      "Pre-booked private taxis for everyday journeys in Makkah, Madinah, Jeddah, Riyadh, Dammam and other Saudi cities.",
     intro:
-      "A city taxi here is a short ride at an agreed time, in a cab you booked. It is not the same as an intercity transfer, where the journey is long, or a chauffeur, where one driver stays with you. This page explains when a city taxi is the right choice, why booking ahead matters in these four cities, and what to know about each.",
+      "A city taxi here is a short ride at an agreed time, in a cab you booked. It is not the same as an intercity transfer, where the journey is long, or a chauffeur, where one driver stays with you. This page explains when a city taxi is the right choice, why booking ahead matters, and what to know about the cities where most of our rides happen.",
     facts: [
-      { label: "Cities", value: "Makkah, Madinah, Jeddah and Taif" },
+      { label: "Cities", value: "Cities across Saudi Arabia" },
     ],
     sections: [
       {
@@ -332,7 +345,7 @@ const baseServicePages: ServicePage[] = [
       },
       {
         question: "Which cities do you cover?",
-        answer: "Makkah, Madinah, Jeddah and Taif.",
+        answer: "Cities across Saudi Arabia, including Makkah, Madinah, Jeddah, Taif, Riyadh, Dammam and Al Khobar. See [locations](/locations) for the full list.",
       },
       {
         question: "Can I book a taxi at night?",
@@ -353,14 +366,14 @@ const baseServicePages: ServicePage[] = [
   },
   {
     slug: "intercity-transfers",
-    metaTitle: "Intercity Taxi: Makkah, Madinah, Jeddah & Taif",
+    metaTitle: "Intercity Taxi Across Saudi Arabia",
     metaDescription:
-      "Private intercity transfers between Makkah, Madinah, Jeddah and Taif: distances, journey times, miqat and prayer stops, and car versus train.",
-    h1: "Intercity Transfers Between Makkah, Madinah, Jeddah & Taif",
+      "Private intercity transfers across Saudi Arabia, from Makkah to Madinah to Riyadh to Dammam: distances, journey times, prayer stops, and car versus train.",
+    h1: "Intercity Transfers Across Saudi Arabia",
     heroDescription:
       "Private door-to-door journeys between the Holy Cities, Jeddah and Taif, planned around your group and luggage.",
     intro:
-      "The four cities are close enough to link in one trip and far enough apart that the journey between them needs a plan. Jeddah to Makkah is an hour, Makkah to Madinah is about five, and Taif is a climb into the mountains. This page helps you choose how to travel, what each journey involves, and where the stops are.",
+      "In the west, Makkah, Madinah, Jeddah and Taif are close enough to link in one trip and far enough apart that the journey between them needs a plan. Jeddah to Makkah is an hour, Makkah to Madinah is about five, and Taif is a climb into the mountains. Further afield we also drive between Riyadh, Dammam, Qassim, AlUla, Abha and other cities: see [Riyadh to Dammam](/routes/riyadh-to-dammam), [Riyadh to Makkah](/routes/riyadh-to-makkah) and [Madinah to AlUla](/routes/madinah-to-alula). This page helps you choose how to travel, what each journey involves, and where the stops are.",
     facts: [
       { label: "Jeddah to Makkah", value: "Roughly 80 km, about 1 hour" },
       { label: "Makkah to Madinah", value: "Roughly 450 km, about 4.5 to 5 hours" },
@@ -460,17 +473,17 @@ const baseServicePages: ServicePage[] = [
   },
   {
     slug: "private-chauffeur",
-    metaTitle: "Private Chauffeur in Makkah, Madinah & Jeddah",
+    metaTitle: "Private Chauffeur in Saudi Arabia: Riyadh, Jeddah, Makkah",
     metaDescription:
-      "Hire one driver by the hour, day or several days in Makkah, Madinah, Jeddah or Taif, for Ziyarat, family itineraries and meetings, with waiting time included.",
-    h1: "Private Chauffeur Service in Makkah, Madinah, Jeddah & Taif",
+      "Hire one driver by the hour, day or several days in Makkah, Madinah, Jeddah, Riyadh, Dammam and other Saudi cities, for Ziyarat, family itineraries and meetings, with waiting time included.",
+    h1: "Private Chauffeur Service Across Saudi Arabia",
     heroDescription:
       "One dedicated driver for your schedule: by the hour, by the day, or for a multi-day stay.",
     intro:
       "A chauffeur booking means one driver and one vehicle for your whole schedule, instead of arranging a new ride for every journey. The driver waits between stops and you do not have to find a ride back. It suits visits with several stops, families who want continuity, and anyone who would rather not plan transport day by day.",
     facts: [
       { label: "Hire", value: "By the hour, by the day, or for several days" },
-      { label: "Cities", value: "Makkah, Madinah, Jeddah and Taif" },
+      { label: "Cities", value: "Cities across Saudi Arabia" },
     ],
     sections: [
       {
@@ -552,16 +565,16 @@ const baseServicePages: ServicePage[] = [
   },
   {
     slug: "hotel-transfers",
-    metaTitle: "Hotel Transfers in Makkah, Madinah & Jeddah",
+    metaTitle: "Hotel Transfers in Saudi Arabia: Makkah, Madinah, Riyadh",
     metaDescription:
       "Private hotel transfers for arrival, hotel-to-hotel moves and departure, timed to check-in and checkout, with access near the Haram and Prophet's Mosque planned.",
-    h1: "Hotel Transfers in Makkah, Madinah, Jeddah & Taif",
+    h1: "Hotel Transfers Across Saudi Arabia",
     heroDescription:
       "Airport pickups, hotel-to-hotel moves and departures, planned around your check-in and checkout times.",
     intro:
       "A hotel transfer is the journey that begins or ends your stay, and the difficulty is usually the hotel end: a restricted zone near the Haram or the Prophet's Mosque, a checkout that everyone has chosen at the same time, a room that is not ready. This page is about planning those.",
     facts: [
-      { label: "Cities", value: "Makkah, Madinah, Jeddah and Taif" },
+      { label: "Cities", value: "Cities across Saudi Arabia" },
       { label: "Transfers", value: "Airport, hotel-to-hotel and departures" },
     ],
     sections: [
@@ -629,7 +642,7 @@ const baseServicePages: ServicePage[] = [
       {
         question: "Do you serve hotels in Jeddah and Taif?",
         answer:
-          "Yes. We cover hotels and resorts in Makkah, Madinah, Jeddah and Taif.",
+          "Yes. We cover hotels and resorts in the cities we serve across Saudi Arabia.",
       },
       {
         question: "Can I book for a late check-in?",
@@ -645,16 +658,16 @@ const baseServicePages: ServicePage[] = [
   },
   {
     slug: "business-transportation",
-    metaTitle: "Corporate Taxi in Makkah, Madinah & Jeddah",
+    metaTitle: "Corporate Taxi in Saudi Arabia: Riyadh, Jeddah, Dammam",
     metaDescription:
-      "Executive transfers, delegations and event transport in Makkah, Madinah, Jeddah and Taif, planned around guest arrivals, venues and meeting times.",
-    h1: "Business & Corporate Transportation in Makkah, Madinah, Jeddah & Taif",
+      "Executive transfers, delegations and event transport in Riyadh, Jeddah, Dammam, Makkah, Madinah and across Saudi Arabia, planned around arrivals, venues and meetings.",
+    h1: "Business & Corporate Transportation in Saudi Arabia",
     heroDescription:
       "Executive transfers, delegations and event transport, arranged around your schedule.",
     intro:
-      "Business travel in the Western Region depends on punctual pickups, the right level of vehicle and a driver who knows where the meeting is. This page is for individual executives, groups arriving for a conference or a visit, and companies that move people between Jeddah, Makkah, Madinah and Taif.",
+      "Business travel in Saudi Arabia depends on punctual pickups, the right level of vehicle and a driver who knows where the meeting is. This page is for individual executives, groups arriving for a conference or a visit, and companies that move people between Riyadh, Jeddah, the Eastern Province and the Holy Cities.",
     facts: [
-      { label: "Cities", value: "Makkah, Madinah, Jeddah and Taif" },
+      { label: "Cities", value: "Cities across Saudi Arabia" },
       { label: "Suited to", value: "Executives, delegations and events" },
     ],
     sections: [
@@ -724,7 +737,7 @@ const baseServicePages: ServicePage[] = [
       },
       {
         question: "Which cities do you cover for business?",
-        answer: "Makkah, Madinah, Jeddah and Taif, including airport transfers.",
+        answer: "Cities across Saudi Arabia, including Riyadh, Jeddah, Dammam, Al Khobar, Makkah and Madinah, with airport transfers.",
       },
       {
         question: "How is business transportation priced?",
@@ -735,7 +748,7 @@ const baseServicePages: ServicePage[] = [
   },
 ];
 
-export const servicePages: ServicePage[] = baseServicePages.map((page) => ({
+export const servicePages: ServicePage[] = [...baseServicePages, gccServicePage].map((page) => ({
   ...page,
   sections: [
     ...page.sections,

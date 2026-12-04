@@ -29,11 +29,12 @@ export function AnswerBlock() {
     <Band>
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.25fr_1fr]">
         <div className="flex flex-col gap-5">
-          <SectionHeading eyebrow="What we do" title="Private Taxi & Transfers Across Western Saudi Arabia" />
+          <SectionHeading eyebrow="What we do" title="Private Taxi & Transfers Across Saudi Arabia & the GCC" />
           <p data-reveal className="text-lg leading-relaxed text-brand-dark/80">
-            Al Safa Taxi provides private transportation across Makkah, Madinah, Jeddah and Taif. You
-            can arrange an airport pickup, a hotel transfer, Umrah transportation, a Ziyarat trip, a
-            city ride, a journey between the cities, or a private chauffeur for the day.
+            Al Safa Taxi provides private transportation across Saudi Arabia, from the Holy Cities of
+            Makkah and Madinah to Riyadh, Jeddah, Dammam and beyond, and across the border to the GCC.
+            You can arrange an airport pickup, a hotel transfer, Umrah transportation, a Ziyarat trip,
+            a city ride, a long-distance journey, or a private chauffeur for the day.
           </p>
           <p data-reveal className="text-base leading-relaxed text-brand-dark/70">
             Every ride is private: one vehicle and one driver for your group, chosen by passengers
@@ -228,7 +229,7 @@ export function AirportHub() {
     <Band>
       <SectionHeading
         eyebrow="Airports"
-        title="Airport Transfers in Western Saudi Arabia"
+        title="Airport Transfers Across Saudi Arabia"
         description="Makkah does not have a commercial passenger airport, so many Makkah-bound travellers arrive through Jeddah Airport."
       />
 

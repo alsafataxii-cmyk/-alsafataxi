@@ -9,7 +9,7 @@ const strip = [
   "Private vehicles",
   "Professional drivers",
   "Airport & intercity transfers",
-  "Makkah, Madinah, Jeddah & Taif",
+  "All of Saudi Arabia & GCC",
   "24/7 booking",
 ];
 
@@ -40,12 +40,13 @@ export default function HomeHero() {
           </span>
 
           <h1 className="anim-rise text-4xl font-bold leading-tight text-white sm:text-5xl">
-            Reliable Taxi &amp; Private Transportation Across Makkah, Madinah, Jeddah &amp; Taif
+            Reliable Taxi &amp; Private Transportation Across Saudi Arabia &amp; the GCC
           </h1>
 
           <p className="anim-fade-up max-w-xl text-lg leading-relaxed text-white/75 [--delay:200ms]">
-            Private taxi and chauffeur transportation across Makkah, Madinah, Jeddah and Taif,
-            including airport transfers, Umrah journeys, Ziyarat and direct intercity travel. Send
+            Private taxi and chauffeur transportation across Saudi Arabia, from Makkah, Madinah and
+            Jeddah to Riyadh and Dammam, with airport transfers, Umrah journeys, intercity travel and
+            cross-border trips to the GCC. Send
             your trip details, and we confirm the vehicle and price before you go.
           </p>
 

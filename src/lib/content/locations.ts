@@ -2,6 +2,7 @@ import { locationExtras } from "@/lib/content/extra-places";
 import { placeTopups } from "@/lib/content/extra-topups";
 import { finalExtras } from "@/lib/content/extra-final";
 import type { ContentSection, Fact, Faq } from "@/lib/content/types";
+import { kingdomLocationPages } from "@/lib/content/locations-kingdom";
 
 export type LocationPage = {
   slug: string;
@@ -16,6 +17,8 @@ export type LocationPage = {
   sections: ContentSection[];
   airportSlug?: string;
   routeSlugs: string[];
+  // Cities to link to from this page; defaults to the western cluster.
+  nearby?: string[];
   faqs: Faq[];
 };
 
@@ -449,7 +452,7 @@ const baseLocationPages: LocationPage[] = [
   },
 ];
 
-export const locationPages: LocationPage[] = baseLocationPages.map((page) => ({
+export const locationPages: LocationPage[] = [...baseLocationPages, ...kingdomLocationPages].map((page) => ({
   ...page,
   sections: [
     ...page.sections,

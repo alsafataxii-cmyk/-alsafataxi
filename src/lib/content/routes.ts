@@ -2,6 +2,8 @@ import { routeExtras } from "@/lib/content/extra-routes";
 import { routeExtrasMore } from "@/lib/content/extra-routes-more";
 import { finalExtras } from "@/lib/content/extra-final";
 import type { ContentSection, Faq } from "@/lib/content/types";
+import { kingdomRoutePages } from "@/lib/content/routes-kingdom";
+import { gccRoutePages } from "@/lib/content/routes-gcc";
 
 export type RoutePage = {
   slug: string;
@@ -1261,7 +1263,7 @@ const baseRoutePages: RoutePage[] = [
   },
 ];
 
-export const routePages: RoutePage[] = baseRoutePages.map((page) => ({
+export const routePages: RoutePage[] = [...baseRoutePages, ...kingdomRoutePages, ...gccRoutePages].map((page) => ({
   ...page,
   sections: [
     ...page.sections,

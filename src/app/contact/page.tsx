@@ -117,7 +117,7 @@ export default function ContactPage() {
               <SectionHeading eyebrow="Service Areas" title="Where We Operate" />
               <p className="text-base leading-relaxed text-brand-dark/70">
                 {siteConfig.name} provides private taxi, airport transfer, Umrah and Ziyarat
-                transportation in four cities and on the roads between them.
+                transportation in cities across Saudi Arabia, and cross-border trips to the GCC.
               </p>
               <ul className="grid grid-cols-2 gap-3">
                 {locationPages.map((location) => (

@@ -21,6 +21,7 @@ import {
   WhatToExpect,
 } from "@/components/home/HomeSectionsB";
 import { homePageFaqs } from "@/lib/content/home-page";
+import { GccCrossBorder, MoreSaudiCities } from "@/components/sections/SaudiGccCoverage";
 import { webPageSchema } from "@/lib/schema";
 import { siteConfig } from "@/lib/site-config";
 
@@ -29,9 +30,9 @@ export default function HomePage() {
     <div className="has-mobile-bar">
       <JsonLd
         data={webPageSchema({
-          name: "Taxi Service in Makkah, Madinah, Jeddah & Taif",
+          name: "Taxi Service in Saudi Arabia & GCC",
           description:
-            "Private taxi, airport transfers, Umrah transportation and Ziyarat tours in Makkah, Madinah, Jeddah and Taif. Book 24/7 with Al Safa Taxi.",
+            "Private taxi across Saudi Arabia: airport transfers, Umrah transport, intercity rides from Riyadh, Jeddah and Dammam, and cross-border trips to the GCC. Book 24/7.",
           path: "/",
         })}
       />
@@ -43,7 +44,9 @@ export default function HomePage() {
       <UmrahSection />
       <ZiyaratSection />
       <CityCoverage />
+      <MoreSaudiCities />
       <PopularRoutes />
+      <GccCrossBorder />
       <FleetSection />
       <WhatToExpect />
       <PracticalNotes />

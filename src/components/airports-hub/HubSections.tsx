@@ -54,8 +54,8 @@ export function AnswerBlock() {
         </div>
         <ul data-reveal className="flex flex-col gap-3 self-start border border-brand-gray bg-brand-beige/60 p-6 text-sm text-brand-dark/80">
           {[
-            "Three airports: JED, MED and TIF",
-            "Four cities: Makkah, Madinah, Jeddah and Taif",
+            "Airports across Saudi Arabia: JED, MED, TIF, RUH, DMM, ULH, AHB and TUU",
+            "Onward travel to any Saudi city, and across the border to the GCC",
             "Hotel, city or onward transfers from each airport",
             "Vehicles for individuals, families and groups",
           ].map((item) => (

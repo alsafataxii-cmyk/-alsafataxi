@@ -26,7 +26,7 @@ export default function Routes() {
         <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
           <SectionHeading
             eyebrow="Popular Routes"
-            title="Popular Taxi Routes Between Makkah, Madinah, Jeddah & Taif"
+            title="Popular Taxi Routes Across Saudi Arabia"
             description="The journeys our customers book most, with distances and typical journey times."
           />
           <Button href="/routes" variant="outline-dark" className="shrink-0">

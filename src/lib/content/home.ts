@@ -4,7 +4,7 @@ export const homeFaqs: Faq[] = [
   {
     question: "Which cities do you serve?",
     answer:
-      "We serve Makkah, Madinah, Jeddah and Taif, including transfers at Jeddah, Madinah and Taif airports and journeys between the cities.",
+      "We serve cities across Saudi Arabia, from Makkah, Madinah and Jeddah to Riyadh, Dammam and beyond, with airport transfers, intercity journeys and cross-border trips to the GCC.",
   },
   {
     question: "Do you offer airport transfers?",
@@ -44,7 +44,7 @@ export const homeFaqs: Faq[] = [
   {
     question: "Can I book intercity travel between the cities?",
     answer:
-      "Yes. We run private journeys between Makkah, Madinah, Jeddah and Taif, for example Makkah to Madinah or Jeddah Airport to Makkah.",
+      "Yes. We run private journeys between Saudi cities, for example Makkah to Madinah, Jeddah Airport to Makkah or Riyadh to Dammam.",
   },
   {
     question: "Can I book a taxi from Makkah to Madinah?",

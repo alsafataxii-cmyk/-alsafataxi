@@ -15,9 +15,9 @@ import JsonLd from "@/components/ui/JsonLd";
 import { collectionSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Taxi Locations: Makkah, Madinah, Jeddah & Taif",
+  title: "Taxi Locations Across Saudi Arabia",
   description:
-    "Al Safa Taxi serves Makkah, Madinah, Jeddah and Taif and the Jeddah (JED), Madinah (MED) and Taif (TIF) airports. Choose your city for details.",
+    "Al Safa Taxi serves cities and airports across Saudi Arabia, from Makkah, Madinah and Jeddah to Riyadh, Dammam, AlUla and Abha. Choose your city for details.",
   path: "/locations",
 });
 
@@ -30,7 +30,7 @@ export default function LocationsPage() {
       <JsonLd
         data={collectionSchema({
           name: "Taxi Service Areas",
-          description: "Private taxi service in Makkah, Madinah, Jeddah and Taif, plus their airports.",
+          description: "Private taxi service in cities across Saudi Arabia, plus their airports.",
           path: "/locations",
           items: [...cities, ...airports].map((item) => ({ name: item.name, href: item.href })),
         })}
@@ -38,19 +38,19 @@ export default function LocationsPage() {
       <PageHero
         eyebrow="Where We Drive"
         title="Cities & Airports We Serve"
-        description="We serve Makkah, Madinah, Jeddah and Taif. Choose a city or airport for taxi and transfer details."
+        description="We serve cities and airports across Saudi Arabia. Choose a city or airport for taxi and transfer details."
       />
       <Breadcrumbs items={[{ label: "Locations", href: "/locations" }]} />
 
       <section className="bg-white">
         <div className="mx-auto max-w-8xl px-4 py-20 sm:px-6 lg:px-8">
           <div className="flex max-w-3xl flex-col gap-5">
-            <SectionHeading eyebrow="Cities" title="Taxi Service in Four Cities" />
+            <SectionHeading eyebrow="Cities" title="Taxi Service Across Saudi Arabia" />
             <p className="text-base leading-relaxed text-brand-dark/70">
-              We focus on the Western Region of Saudi Arabia. Each city has its own roads
-              and routines: vehicle access can be limited around the Haram in Makkah and
-              the Prophet&apos;s Mosque in Madinah, Jeddah is spread along the coast, and Taif sits
-              in the mountains. Choose a city for practical details on how we plan journeys there.
+              We drive across Saudi Arabia, from the Holy Cities in the west to Riyadh, the
+              Eastern Province and the north and south. Each city has its own roads and routines:
+              vehicle access can be limited around the Haram in Makkah and the Prophet&apos;s Mosque
+              in Madinah, Riyadh is spread out, and Abha and Taif sit in the mountains. Choose a city for practical details on how we plan journeys there.
             </p>
           </div>
           <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">

@@ -15,7 +15,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = pageMetadata({
   title: "About Our Private Taxi & Transfer Service",
   description:
-    "Al Safa Taxi provides private taxi, airport transfer, Umrah and Ziyarat transportation across Makkah, Madinah, Jeddah and Taif.",
+    "Al Safa Taxi provides private taxi, airport transfer, Umrah and Ziyarat transportation across Saudi Arabia, with cross-border trips to the GCC.",
   path: "/about",
 });
 
@@ -25,7 +25,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About Us"
         title="Private Transportation, Built on Trust"
-        description="Al Safa Taxi provides private transportation for travellers and residents across Makkah, Madinah, Jeddah and Taif."
+        description="Al Safa Taxi provides private transportation for travellers and residents across Saudi Arabia and into the GCC."
       />
 
       <section className="bg-white">
@@ -34,9 +34,9 @@ export default function AboutPage() {
             <div className="flex flex-col gap-5">
               <SectionHeading eyebrow="Who We Are" title="Safe Journeys, Greater Destinations" />
               <p className="text-base leading-relaxed text-brand-dark/70">
-                {siteConfig.name} is a private transportation service focused on the Western
-                Region of Saudi Arabia. We arrange airport transfers, Umrah transportation,
-                Ziyarat tours, city rides and journeys between Makkah, Madinah, Jeddah and Taif.
+                {siteConfig.name} is a private transportation service across Saudi Arabia. We arrange
+                airport transfers, Umrah transportation, Ziyarat tours, city rides, long-distance
+                journeys between Saudi cities and cross-border trips to the GCC.
               </p>
               <p className="text-base leading-relaxed text-brand-dark/70">
                 Our approach is simple: understand your plans, confirm the vehicle and price
@@ -51,7 +51,7 @@ export default function AboutPage() {
                 {[
                   { label: "Business", value: siteConfig.legalName },
                   { label: "Owner", value: siteConfig.owner },
-                  { label: "Service area", value: "Makkah, Madinah, Jeddah and Taif" },
+                  { label: "Service area", value: "Saudi Arabia, with cross-border trips to the GCC" },
                   { label: "Phone / WhatsApp", value: siteConfig.phone },
                   { label: "Email", value: siteConfig.email },
                   { label: "Booking line", value: siteConfig.hours },
@@ -88,7 +88,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="What We Do"
             title="Private Transportation for Visitors and Residents"
-            description="We arrange the journeys that pilgrims, families, business travellers and residents make between the airports, hotels and cities of the Western Region."
+            description="We arrange the journeys that pilgrims, families, business travellers and residents make between the airports, hotels and cities of Saudi Arabia, and across the border to the GCC."
           />
           <ul className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((service) => (

@@ -35,8 +35,12 @@ export default async function LocationDetailPage({ params }: PageParams) {
   if (!page) notFound();
   const photos = airportPagePhotos[`locations/${slug}`];
 
-  const otherLocations = locationPages.map((item) => item.slug).filter((item) => item !== slug);
+  const westernCluster = ["makkah", "madinah", "jeddah", "taif", "riyadh", "yanbu"];
+  const otherLocations = (page.nearby ?? westernCluster).filter(
+    (item) => item !== slug && locationPages.some((location) => location.slug === item),
+  );
   const isHolyCity = slug === "makkah" || slug === "madinah";
+  const umrahRelevant = isHolyCity || slug === "jeddah";
 
   return (
     <DetailPage
@@ -61,7 +65,7 @@ export default async function LocationDetailPage({ params }: PageParams) {
         locations: otherLocations,
         airports: page.airportSlug ? [page.airportSlug] : [],
         routes: page.routeSlugs,
-        includeUmrah: slug !== "taif",
+        includeUmrah: umrahRelevant,
       })}
       faqs={page.faqs}
       faqTitle={`${page.name} Taxi FAQs`}

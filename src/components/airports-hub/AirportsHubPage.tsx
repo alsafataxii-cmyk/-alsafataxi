@@ -21,30 +21,32 @@ import {
   TerminalToHotel,
   TransferSteps,
 } from "@/components/airports-hub/HubGuideSections";
+import { MoreSaudiAirports } from "@/components/sections/SaudiGccCoverage";
+import { airportPages } from "@/lib/content/airports";
 import { airportsHubFaqs } from "@/lib/content/airports-hub";
 import { collectionSchema, serviceSchema, webPageSchema } from "@/lib/schema";
 import { siteConfig } from "@/lib/site-config";
 
 const path = "/airports";
 const description =
-  "Private airport transfers at Jeddah (JED), Madinah (MED) and Taif (TIF) airports, with onward travel to Makkah and Madinah hotels. Book 24/7.";
+  "Private airport transfers at Jeddah (JED), Madinah (MED), Riyadh (RUH), Dammam (DMM), Taif, AlUla, Abha and Tabuk airports, with onward travel anywhere in Saudi Arabia. Book 24/7.";
 
 export default function AirportsHubPage() {
   return (
     <div className="has-mobile-bar">
       <JsonLd
         data={webPageSchema({
-          name: "Punctual Transfers at Jeddah, Madinah & Taif Airports",
+          name: "Punctual Airport Transfers Across Saudi Arabia",
           description,
           path,
         })}
       />
       <JsonLd
         data={serviceSchema({
-          name: "Airport Transfers at Jeddah, Madinah and Taif",
+          name: "Airport Transfers Across Saudi Arabia",
           description,
           path,
-          areas: ["Jeddah", "Madinah", "Taif", "Makkah"],
+          areas: ["Saudi Arabia"],
         })}
       />
       <JsonLd
@@ -52,11 +54,10 @@ export default function AirportsHubPage() {
           name: "Airports served by Al Safa Taxi",
           description,
           path,
-          items: [
-            { name: "Jeddah Airport (JED)", href: "/airports/jeddah-airport" },
-            { name: "Madinah Airport (MED)", href: "/airports/madinah-airport" },
-            { name: "Taif Airport (TIF)", href: "/airports/taif-airport" },
-          ],
+          items: airportPages.map((airport) => ({
+            name: `${airport.city} Airport (${airport.code})`,
+            href: `/airports/${airport.slug}`,
+          })),
         })}
       />
 
@@ -65,6 +66,7 @@ export default function AirportsHubPage() {
 
       <AnswerBlock />
       <AirportSelector />
+      <MoreSaudiAirports />
       <AirportComparison />
       <DestinationExplorer />
       <UmrahAirports />

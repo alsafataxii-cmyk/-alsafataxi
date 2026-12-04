@@ -3,7 +3,7 @@ import type { Faq } from "@/lib/content/types";
 export const quickAnswers = [
   {
     q: "Which cities does Al Safa Taxi serve?",
-    a: "Makkah, Madinah, Jeddah and Taif, in Saudi Arabia's Western Region.",
+    a: "Cities across Saudi Arabia, including Makkah, Madinah, Jeddah, Riyadh and Dammam, plus cross-border trips to the GCC.",
     href: "/locations",
     link: "See the cities",
   },
@@ -37,7 +37,7 @@ export const homePageFaqs: Faq[] = [
   {
     question: "Which cities do you serve?",
     answer:
-      "Makkah, Madinah, Jeddah and Taif, together with the roads between them. We do not cover other Saudi cities such as Riyadh or Dammam.",
+      "We serve cities across Saudi Arabia, including Makkah, Madinah, Jeddah, Taif, Riyadh, Dammam, Al Khobar, Yanbu, AlUla, Tabuk, Abha, Qassim, Hail and Jazan, and the roads between them. We also run cross-border trips from Saudi Arabia to the UAE, Qatar, Bahrain, Kuwait and Oman.",
   },
   {
     question: "Which airports do you serve?",

@@ -38,12 +38,12 @@ export default function HubHero() {
           </span>
 
           <h1 className="anim-rise text-4xl font-bold leading-tight text-white sm:text-5xl">
-            Punctual Transfers at Jeddah, Madinah &amp; Taif Airports
+            Punctual Airport Transfers Across Saudi Arabia
           </h1>
 
           <p className="anim-fade-up max-w-xl text-lg leading-relaxed text-white/75 [--delay:200ms]">
-            Private airport pickups and drop-offs across Jeddah, Madinah and Taif, with direct
-            transfers to hotels in Makkah, Madinah, Jeddah and Taif.
+            Private airport pickups and drop-offs across Saudi Arabia, from Jeddah, Madinah and Taif
+            to Riyadh, Dammam, AlUla, Abha and Tabuk, with direct transfers to your hotel.
           </p>
 
           <ul className="anim-fade-up flex flex-col gap-2.5 text-sm text-white/85 [--delay:300ms]">

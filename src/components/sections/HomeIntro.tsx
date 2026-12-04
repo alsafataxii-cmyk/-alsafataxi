@@ -18,11 +18,11 @@ export default function HomeIntro() {
         <div className="flex flex-col gap-6 lg:col-span-3">
           <SectionHeading
             eyebrow="About the Service"
-            title="Taxi Service Across Makkah, Madinah, Jeddah & Taif"
+            title="Taxi Service Across Saudi Arabia"
           />
           <p className="text-base leading-relaxed text-brand-dark/70">
-            Al Safa Taxi is a private taxi and transfer service for the Western Region of Saudi
-            Arabia. Whether you have just landed in Jeddah, are heading from Makkah to Madinah
+            Al Safa Taxi is a private taxi and transfer service across Saudi Arabia, with
+            cross-border trips to the GCC. Whether you have just landed in Jeddah, are heading from Makkah to Madinah
             after Umrah, or need a driver for a day of Ziyarat, we arrange the journey around your
             plans.
           </p>

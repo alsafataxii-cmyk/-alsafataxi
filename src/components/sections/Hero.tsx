@@ -32,9 +32,9 @@ export default function Hero() {
             style={{ "--delay": "250ms" } as CSSProperties}
             className="anim-fade-up max-w-lg text-lg leading-relaxed text-white/70"
           >
-            Al Safa Taxi provides private taxi and transportation services in the Western Region
-            of Saudi Arabia: airport transfers, Umrah transportation, Ziyarat tours and journeys
-            between Makkah, Madinah, Jeddah and Taif, with bookings taken around the clock.
+            Al Safa Taxi provides private taxi and transportation services across Saudi Arabia:
+            airport transfers, Umrah transportation, Ziyarat tours, intercity journeys and
+            cross-border trips to the GCC, with bookings taken around the clock.
           </p>
 
           <div

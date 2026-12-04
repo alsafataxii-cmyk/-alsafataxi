@@ -14,7 +14,7 @@ import { siteConfig } from "@/lib/site-config";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Book a Taxi in Makkah, Madinah, Jeddah & Taif",
+  title: "Book a Taxi in Saudi Arabia & GCC",
   description:
     "Book a private taxi online, by phone or WhatsApp. Airport transfers, Umrah and Ziyarat transportation, city taxi and intercity travel, available 24/7.",
   path: "/book",
@@ -44,7 +44,7 @@ export default function BookPage() {
     <>
       <PageHero
         eyebrow="Book Your Ride"
-        title="Book a Taxi in Makkah, Madinah, Jeddah & Taif"
+        title="Book a Taxi in Saudi Arabia & GCC"
         description="Fill in your trip details below and send them straight to us on WhatsApp, or call us directly for immediate assistance."
       />
       <Breadcrumbs items={[{ label: "Book", href: "/book" }]} />

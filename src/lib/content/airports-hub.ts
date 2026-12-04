@@ -68,6 +68,6 @@ export const airportsHubFaqs: Faq[] = [
   {
     question: "Can I arrange an onward transfer to another city?",
     answer:
-      "Yes, between Makkah, Madinah, Jeddah and Taif, which is our service area. You can book the airport leg and the next leg together, or add the second one later from your hotel. See [intercity transfers](/services/intercity-transfers).",
+      "Yes, to any city we serve in Saudi Arabia, and across the border to the GCC from Riyadh and Dammam. You can book the airport leg and the next leg together, or add the second one later from your hotel. See [intercity transfers](/services/intercity-transfers).",
   },
 ];
