@@ -2,8 +2,9 @@
 // Run after `next build`: node scripts/audit.mjs
 import { readFileSync, readdirSync, statSync, existsSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const root = new URL("..", import.meta.url).pathname;
+const root = fileURLToPath(new URL("..", import.meta.url));
 const base = join(root, ".next/server/app");
 const locks = JSON.parse(readFileSync(join(root, "seo/locks.json"), "utf8"));
 
@@ -27,7 +28,7 @@ function walk(dir) {
 
 const pages = {};
 for (const file of walk(base)) {
-  const rel = file.slice(base.length, -5);
+  const rel = file.slice(base.length, -5).replace(/\\/g, "/");
   if (rel.includes("_not-found") || rel.includes("_global")) continue;
   const url = rel === "/index" ? "/" : rel;
   const html = readFileSync(file, "utf8");

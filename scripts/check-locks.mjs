@@ -1,9 +1,10 @@
 // Verifies that every page's rendered <title> and <h1> still match seo/locks.json.
 // Run after `next build`: node scripts/check-locks.mjs
 import { readFileSync, existsSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 
 const locks = JSON.parse(readFileSync(new URL("../seo/locks.json", import.meta.url), "utf8"));
-const base = new URL("../.next/server/app", import.meta.url).pathname;
+const base = fileURLToPath(new URL("../.next/server/app", import.meta.url));
 const strip = (s) =>
   s.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#x27;/g, "'").trim();
 

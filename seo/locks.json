@@ -194,5 +194,77 @@
  "/routes/madinah-to-makkah/staria": {
   "title": "Staria Madinah to Makkah | Al Safa Taxi",
   "h1": "Hyundai Staria from Madinah to Makkah"
+ },
+ "/routes/riyadh-to-dammam": {
+  "title": "Riyadh to Dammam Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Dammam Taxi"
+ },
+ "/routes/riyadh-to-qassim": {
+  "title": "Riyadh to Qassim Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Qassim Taxi"
+ },
+ "/routes/riyadh-to-makkah": {
+  "title": "Riyadh to Makkah Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Makkah Taxi"
+ },
+ "/routes/riyadh-to-madinah": {
+  "title": "Riyadh to Madinah Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Madinah Taxi"
+ },
+ "/routes/jeddah-to-riyadh": {
+  "title": "Jeddah to Riyadh Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Jeddah to Riyadh Taxi"
+ },
+ "/routes/madinah-to-alula": {
+  "title": "Madinah to AlUla Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Madinah to AlUla Taxi"
+ },
+ "/routes/madinah-to-yanbu": {
+  "title": "Madinah to Yanbu Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Madinah to Yanbu Taxi"
+ },
+ "/routes/jeddah-to-abha": {
+  "title": "Jeddah to Abha Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Jeddah to Abha Taxi"
+ },
+ "/routes/riyadh-to-dubai": {
+  "title": "Riyadh to Dubai Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Dubai Taxi"
+ },
+ "/routes/riyadh-to-abu-dhabi": {
+  "title": "Riyadh to Abu Dhabi Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Abu Dhabi Taxi"
+ },
+ "/routes/riyadh-to-doha": {
+  "title": "Riyadh to Doha Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Doha Taxi"
+ },
+ "/routes/riyadh-to-bahrain": {
+  "title": "Riyadh to Bahrain Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Bahrain Taxi"
+ },
+ "/routes/riyadh-to-kuwait": {
+  "title": "Riyadh to Kuwait Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Kuwait Taxi"
+ },
+ "/routes/riyadh-to-muscat": {
+  "title": "Riyadh to Muscat Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Riyadh to Muscat Taxi"
+ },
+ "/routes/dammam-to-bahrain": {
+  "title": "Dammam to Bahrain Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Dammam to Bahrain Taxi"
+ },
+ "/routes/dammam-to-doha": {
+  "title": "Dammam to Doha Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Dammam to Doha Taxi"
+ },
+ "/routes/dammam-to-kuwait": {
+  "title": "Dammam to Kuwait Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Dammam to Kuwait Taxi"
+ },
+ "/routes/dammam-to-dubai": {
+  "title": "Dammam to Dubai Taxi | Private Transfer | Al Safa Taxi",
+  "h1": "Dammam to Dubai Taxi"
  }
 }
