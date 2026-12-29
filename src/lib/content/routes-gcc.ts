@@ -434,7 +434,7 @@ export const gccRoutePages: RoutePage[] = [
         ],
       },
     ],
-    locationSlugs: ["dammam"],
+    locationSlugs: ["dammam", "jubail"],
     airportSlug: "dammam-airport",
     serviceSlugs: ["gcc-cross-border-transfers", "intercity-transfers"],
     relatedRouteSlugs: ["riyadh-to-kuwait", "dammam-to-bahrain"],

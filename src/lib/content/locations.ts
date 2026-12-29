@@ -3,6 +3,7 @@ import { placeTopups } from "@/lib/content/extra-topups";
 import { finalExtras } from "@/lib/content/extra-final";
 import type { ContentSection, Fact, Faq } from "@/lib/content/types";
 import { kingdomLocationPages } from "@/lib/content/locations-kingdom";
+import { kingdomPlaceExtras } from "@/lib/content/extra-places-kingdom";
 
 export type LocationPage = {
   slug: string;
@@ -459,7 +460,9 @@ export const locationPages: LocationPage[] = [...baseLocationPages, ...kingdomLo
     ...(locationExtras[page.slug] ?? []),
     ...(placeTopups[page.slug] ?? []),
     ...(finalExtras[`locations/${page.slug}`] ?? []),
+    ...(kingdomPlaceExtras[page.slug]?.sections ?? []),
   ],
+  faqs: [...page.faqs, ...(kingdomPlaceExtras[page.slug]?.faqs ?? [])],
 }));
 
 export function getLocationPage(slug: string) {

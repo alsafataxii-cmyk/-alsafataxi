@@ -266,5 +266,9 @@
  "/routes/dammam-to-dubai": {
   "title": "Dammam to Dubai Taxi | Private Transfer | Al Safa Taxi",
   "h1": "Dammam to Dubai Taxi"
+ },
+ "/locations/jubail": {
+  "title": "Jubail Taxi Service | Industrial City, Airport & Kuwait Rides | Al Safa Taxi",
+  "h1": "Jubail Taxi Service: Industrial City, Airport & Intercity Rides"
  }
 }

@@ -142,7 +142,7 @@ export const kingdomLocationPages: LocationPage[] = [
       "dammam-to-dubai",
       "riyadh-to-dammam",
     ],
-    nearby: ["al-khobar", "riyadh", "qassim"],
+    nearby: ["al-khobar", "jubail", "riyadh", "qassim"],
     faqs: [
       {
         question: "How far is Dammam Airport from the city?",
@@ -207,7 +207,7 @@ export const kingdomLocationPages: LocationPage[] = [
     ],
     airportSlug: "dammam-airport",
     routeSlugs: ["dammam-to-bahrain", "dammam-to-doha", "riyadh-to-dammam"],
-    nearby: ["dammam", "riyadh"],
+    nearby: ["dammam", "jubail", "riyadh"],
     faqs: [
       {
         question: "How long does it take to reach Bahrain from Al Khobar?",
@@ -612,6 +612,88 @@ export const kingdomLocationPages: LocationPage[] = [
       },
     ],
   },
+  {
+    slug: "jubail",
+    name: "Jubail",
+    tagline: "Industrial Coast",
+    metaTitle: "Jubail Taxi Service | Industrial City, Airport & Kuwait Rides",
+    metaDescription:
+      "Private taxi in Jubail for Jubail Industrial City site runs, Dammam Airport (DMM) transfers, rides to Dammam and Al Khobar, and trips north to Kuwait.",
+    h1: "Jubail Taxi Service: Industrial City, Airport & Intercity Rides",
+    heroDescription:
+      "Private cars in Jubail and Jubail Industrial City, to Dammam Airport, around the Eastern Province and north to Kuwait.",
+    intro:
+      "Jubail is two places in one. The old town of Jubail sits on the Gulf coast, and to the south and east lies Jubail Industrial City, one of the largest industrial zones in the world, with plants, company compounds, residential districts and its own beaches. Most visitors are here for work, and their days are built around shift times, site gates and the drive to King Fahd International Airport. We arrange private cars for all of it.",
+    facts: [
+      { label: "Nearest airport", value: "King Fahd International (DMM), Dammam" },
+      { label: "Dammam", value: "Roughly 90 to 100 km, about 1 hour" },
+      { label: "Kuwait border (Al Khafji)", value: "Roughly 250 km, about 2.5 to 3 hours" },
+      { label: "Riyadh", value: "Roughly 500 km, about 5 hours" },
+    ],
+    sections: [
+      {
+        heading: "Site runs in the industrial city",
+        paragraphs: [
+          "Jubail Industrial City is large, and plants, laydown yards and offices are spread across it with controlled gates. A company name is rarely enough for a driver: send the plant, the gate number or a map pin, and the name of the person who is expecting you. If the site needs drivers or vehicles registered in advance, tell us early so the paperwork is in place before the first pickup.",
+          "For contractors and visiting engineers we arrange regular pickups for a week or longer, timed to your shifts. See [business transportation](/services/business-transportation).",
+        ],
+        cta: true,
+      },
+      {
+        heading: "Airport transfers to King Fahd International",
+        paragraphs: [
+          "Jubail has no passenger airport of its own, so most people fly through King Fahd International in Dammam. It lies between Jubail and Dammam, which makes the transfer shorter from Jubail than from Al Khobar. Send your flight number for arrivals, and your flight time for departures, and we will plan the pickup. See [Dammam Airport taxi](/airports/dammam-airport).",
+        ],
+      },
+      {
+        heading: "Dammam, Al Khobar and the coast",
+        paragraphs: [
+          "Many people based in Jubail head south at weekends to Dammam and Al Khobar for shopping, the corniche or a meal out. The drive is about an hour on the coastal motorway. We can arrange a return trip or a driver for the evening. See [Dammam taxi service](/locations/dammam) and [Al Khobar taxi service](/locations/al-khobar).",
+        ],
+      },
+      {
+        heading: "North to Kuwait",
+        paragraphs: [
+          "Jubail is on the coastal road to Kuwait, so a trip north starts closer to the border than it does from Dammam. The crossing is at Al Khafji on the Saudi side and Al Nuwaiseeb on the Kuwaiti side. Every passenger needs a valid passport and the right entry permission, and Saudi residents need a valid exit and re-entry visa. See [Dammam to Kuwait](/routes/dammam-to-kuwait) and [GCC cross-border transfers](/services/gcc-cross-border-transfers).",
+        ],
+      },
+      {
+        heading: "Off-duty time in Jubail",
+        paragraphs: [
+          "The Fanateer beach and corniche in the industrial city are popular in the evenings and on weekends, and the old town has its own waterfront. Summers are hot and humid, so most people go out after sunset. If you want to be collected late, agree the time and place with the driver before you go.",
+        ],
+      },
+    ],
+    airportSlug: "dammam-airport",
+    routeSlugs: ["dammam-to-kuwait", "dammam-to-bahrain", "riyadh-to-dammam"],
+    nearby: ["dammam", "al-khobar", "riyadh"],
+    faqs: [
+      {
+        question: "How far is Jubail from Dammam Airport?",
+        answer:
+          "King Fahd International lies between Jubail and Dammam. The transfer from Jubail usually takes under an hour in normal traffic.",
+      },
+      {
+        question: "Can you arrange daily pickups to a plant in Jubail Industrial City?",
+        answer:
+          "Yes. Send the site, the gate, your shift times and the dates, and tell us if the driver must be registered at security in advance.",
+      },
+      {
+        question: "Can you take me from Jubail to Kuwait?",
+        answer:
+          "Yes. The trip goes north along the coast to the Al Khafji crossing. Everyone needs a valid passport and the right entry permission, and border time is extra.",
+      },
+      {
+        question: "Do you drive from Jubail to Riyadh?",
+        answer: "Yes. It is roughly 500 km, usually about five hours, plus stops.",
+      },
+      {
+        question: "How do I get a Jubail taxi price?",
+        answer:
+          "Send the pickup, the destination, the date and time and the group size. We confirm the vehicle and the price before you travel.",
+      },
+    ],
+  },
 ];
 
 export const kingdomLocationCtaLines: Record<string, string> = {
@@ -635,4 +717,6 @@ export const kingdomLocationCtaLines: Record<string, string> = {
     "Send your Hail pickup and plans, including any trip to Jubbah, and we will confirm the car and the price.",
   "locations/jazan":
     "Send your flight, sailing or Abha plans and your group size, and we will confirm the car and the price.",
+  "locations/jubail":
+    "Send your Jubail pickup, the site gate or destination and your shift or flight time, and we will confirm the car and the price.",
 };

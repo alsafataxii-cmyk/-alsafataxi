@@ -201,6 +201,7 @@ export const locations: LocationEntry[] = [
   { slug: "qassim", name: "Qassim", subtitle: "Central Region", type: "city", href: "/locations/qassim" },
   { slug: "hail", name: "Hail", subtitle: "Northern Region", type: "city", href: "/locations/hail" },
   { slug: "jazan", name: "Jazan", subtitle: "Southern Coast", type: "city", href: "/locations/jazan" },
+  { slug: "jubail", name: "Jubail", subtitle: "Industrial Coast", type: "city", href: "/locations/jubail" },
   {
     slug: "jeddah-airport",
     name: "King Abdulaziz International",
