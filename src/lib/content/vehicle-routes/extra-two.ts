@@ -42,7 +42,7 @@ export const extraTwo: Record<string, { blocks: Block[]; faqs: Faq[] }> = {
     faqs: [
       { question: "Will we arrive in Madinah in time for a particular prayer?", answer: "We cannot promise an arrival time, because traffic and stops vary. If arriving before a prayer matters to you, tell us and we will suggest a departure time with a generous margin." },
       { question: "Can we book the return from Madinah at the same time?", answer: "Yes. Send both dates and we will plan both journeys, so you do not have to arrange the second one from Madinah." },
-      { question: "Can two families share one 7 seater?", answer: "Yes, if the total number of passengers and bags fits. Send the combined numbers and both families' Madinah hotels if they differ." },
+      { question: "Can two families travel together in one private 7 seater?", answer: "Yes, if the total number of passengers and bags fits. Send the combined numbers and both families' Madinah hotels if they differ." },
     ],
   },
 

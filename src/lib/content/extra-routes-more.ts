@@ -27,7 +27,7 @@ export const routeExtrasMore: Record<string, ContentSection[]> = {
       ],
     },
     {
-      heading: "Sharing the ride with family",
+      heading: "Splitting a family across two cars",
       paragraphs: [
         "Large families often travel to Taif in two cars and come back in one, or the other way round. If the group is splitting on the way down, say which vehicle each person is in and where each will end up in Jeddah. It is easy to assume everyone is going to the same place and discover at the first junction that they are not.",
       ],
